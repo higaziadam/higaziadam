@@ -23,3 +23,16 @@ Computer engineering graduate interested in artificial intelligence, machine lea
 
 **University of Delaware**  
 B.S. in Computer Engineering
+
+## Certification
+
+- Certified Ethical Hacker (CEH) — EC-Council
+
+## Professional Development
+
+- Building with the Claude API — Anthropic
+- Claude Code 101 — Anthropic
+- AI Fluency: Framework and foundations — Anthropic
+- Claude 101 - Anthropic
+- Agents and Workflows — OpenAI Academy
+- SONiC Essentials — NVIDIA
